@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f1bcbcec;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.ustcerge {
+    margin-top: 150px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.sol h3 {
+    color: #FF8F1E;
+    font-size: 30px;
+}
+
+.sol h1 {
+    width: 400px;
+    font-size: 50px;
+}
+
+.sol p {
+    width: 300px;
+    font-size: 20px;
+}
+
+.sol img {
+    width: 50px;
+    height: auto;
+    display: flex;
+    position: absolute;
+    left: 700px;
+    bottom: 500px;
+}
+
+.sol button {
+    background-color: #FF8F1E;
+    width: 140px;
+    height: 50px;
+    color: aliceblue;
+    border-radius: 50px;
+}
+
+
+.altcerge {
+    width: 1200px;
+    height: 500px;
+    background-color: #2F221C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 130px;
+    gap: 80px;
+}
+
+.sol1 img{
+width: 500px;
+height: avto;
+}
+
+.sag1 {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+   
+}
+.sag1 h1 {
+    color: #FF8F1E;
+    font-size: 60px;
+}
+.sag1 h3 {
+    color: #ffffff;
+    font-size: 60px;
+    width: 400px;
+}
+.btn {
+    width: 400px;
+    height: 70px;
+    background-color: #ffffff;
+    border-radius: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+.sag1 button {
+background-color: #FF8F1E;
+color: #ffffff;
+width: 140px;
+height: 40px;
+border-radius: 50px;
+}
+.yarpaq2 {
+    width: 200px;
+    position: relative;
+    bottom: 50px ;
+    left: 950px;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+   
+   
+}
+.son {
+    display: flex;
+    justify-content: space-evenly;
+    width: 80%;
+    height: auto;
+
+}
+ul {
+    list-style: none;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.part1 p {
+font-size: 22px;
+width: 250px;
+}
+
+
+.v img {
+    width:300px;
+    height: 30px;
+
+}
+.v {
+    display: flex;
+    justify-content: space-around;
+    gap: 390px; 
+}
